@@ -48,7 +48,8 @@
    "43f659d9-6f1b-4b0e-9478-278aa059b338",
    "dfb28d5f-6607-44ac-b6ce-ab4f2582886d",
    "686ac867-b3c2-4fbf-b575-0e6e19b10291",
-   "eda4b892-9917-49c9-b82e-6a2f5e6ac0c0"
+   "eda4b892-9917-49c9-b82e-6a2f5e6ac0c0",
+   "e0311f40-51e2-4229-bf19-f3825d740d32"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -104,7 +105,8 @@
    "c42a6452-4b28-4ab7-ad0c-21709e90cd40",
    "cd4e2f47-0e39-4cc9-9724-c5665099cdfd",
    "b9fae95d-6000-49dc-942d-5ab9d02b7149",
-   "86362c65-f3c0-4b50-8142-702c70b0d4f3"
+   "86362c65-f3c0-4b50-8142-702c70b0d4f3",
+   "8bade3c9-cc86-460d-a654-0798318895a1"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -142,36 +144,6 @@
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "f6167e44-4ff4-4262-a874-342517f0d5b7",
-   "title": "Why You Should Try Gemini Neon (Even if You Love Fable)",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/129823342/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F437242919-44100-2-60737e935d621.mp3",
-   "length": "25672723",
-   "type": "audio/mpeg",
-   "published": "2026-11-20T18:30:51+00:00",
-   "secs": 1604,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-You-Should-Try-Gemini-Neon-Even-if-You-Love-Fable-e3sod5e",
-   "day": "2026-11-21",
-   "slot": 1,
-   "of": 2,
-   "pubdate": "2026-11-21T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "a36d0777-1294-4b15-8bc5-bb3a69789c30",
-   "title": "Player-Coach Relationships + Ovechkin's Final Year Pace with Kirk Muller",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/2ace314d-251f-43ae-98d0-a739c608c0bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=2ace314d-251f-43ae-98d0-a739c608c0bd&feed=4jXBOWgY",
-   "length": "47917893",
-   "type": "audio/mpeg",
-   "published": "2026-11-11T22:59:59+00:00",
-   "secs": 2994,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-11-21",
-   "slot": 2,
-   "of": 2,
-   "pubdate": "2026-11-21T04:59:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "ee0abf6d-236e-41af-a05a-bb80ecde9cb3",
@@ -411,6 +383,36 @@
    "slot": 2,
    "of": 2,
    "pubdate": "2026-11-28T04:59:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "e0311f40-51e2-4229-bf19-f3825d740d32",
+   "title": "The Personal Software People Are Actually Building With AI",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/130307405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F437899911-44100-2-5e98b94e4420f8.mp3",
+   "length": "21483937",
+   "type": "audio/mpeg",
+   "published": "2026-11-29T12:33:46+00:00",
+   "secs": 1342,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Personal-Software-People-Are-Actually-Building-With-AI-e3t75sd",
+   "day": "2026-11-29",
+   "slot": 1,
+   "of": 2,
+   "pubdate": "2026-11-29T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "8bade3c9-cc86-460d-a654-0798318895a1",
+   "title": "Leafs Hour: Lineup Jumble Against LA + Tagging Trouble",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/8d0e6e69-60f7-486a-8106-ebea57d5aead/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=8d0e6e69-60f7-486a-8106-ebea57d5aead&feed=4jXBOWgY",
+   "length": "47891144",
+   "type": "audio/mpeg",
+   "published": "2026-11-19T22:00:46+00:00",
+   "secs": 2993,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-11-29",
+   "slot": 2,
+   "of": 2,
+   "pubdate": "2026-11-29T04:59:00-05:00"
   }
  ]
 }

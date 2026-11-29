@@ -7,7 +7,23 @@
 <description>Daily drive playlist, rebuilt every morning.</description>
 <itunes:author>Matt</itunes:author>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Sat, 28 Nov 2026 12:27:01 -0500</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:34:54 -0500</lastBuildDate>
+<item>
+<title>Sun Nov 29 · 1/2 · AI Daily Brief: The Personal Software People Are Actually Building With AI</title>
+<guid isPermaLink="false">drive-2026-11-29-e0311f40-51e2-4229-bf19-f3825d740d32</guid>
+<pubDate>Sun, 29 Nov 2026 05:00:00 -0500</pubDate>
+<enclosure url="https://anchor.fm/s/f7cac464/podcast/play/130307405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F437899911-44100-2-5e98b94e4420f8.mp3" length="21483937" type="audio/mpeg"/>
+<itunes:duration>1342</itunes:duration>
+<link>https://podcasters.spotify.com/pod/show/nlw/episodes/The-Personal-Software-People-Are-Actually-Building-With-AI-e3t75sd</link>
+</item>
+<item>
+<title>Sun Nov 29 · 2/2 · Real Kyper &amp; Bourne: Leafs Hour: Lineup Jumble Against LA + Tagging Trouble</title>
+<guid isPermaLink="false">drive-2026-11-29-8bade3c9-cc86-460d-a654-0798318895a1</guid>
+<pubDate>Sun, 29 Nov 2026 04:59:00 -0500</pubDate>
+<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/8d0e6e69-60f7-486a-8106-ebea57d5aead/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=8d0e6e69-60f7-486a-8106-ebea57d5aead&amp;feed=4jXBOWgY" length="47891144" type="audio/mpeg"/>
+<itunes:duration>2993</itunes:duration>
+<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
+</item>
 <item>
 <title>Sat Nov 28 · 1/2 · AI Daily Brief: How to Talk About AI with Your Family</title>
 <guid isPermaLink="false">drive-2026-11-28-eda4b892-9917-49c9-b82e-6a2f5e6ac0c0</guid>
@@ -134,22 +150,6 @@
 <pubDate>Sun, 22 Nov 2026 04:59:00 -0500</pubDate>
 <enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/7e6027ca-3b85-48b5-9d29-e77985f57602/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=7e6027ca-3b85-48b5-9d29-e77985f57602&amp;feed=4jXBOWgY" length="47858125" type="audio/mpeg"/>
 <itunes:duration>2991</itunes:duration>
-<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
-</item>
-<item>
-<title>Sat Nov 21 · 1/2 · AI Daily Brief: Why You Should Try Gemini Neon (Even if You Love Fable)</title>
-<guid isPermaLink="false">drive-2026-11-21-f6167e44-4ff4-4262-a874-342517f0d5b7</guid>
-<pubDate>Sat, 21 Nov 2026 05:00:00 -0500</pubDate>
-<enclosure url="https://anchor.fm/s/f7cac464/podcast/play/129823342/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F437242919-44100-2-60737e935d621.mp3" length="25672723" type="audio/mpeg"/>
-<itunes:duration>1604</itunes:duration>
-<link>https://podcasters.spotify.com/pod/show/nlw/episodes/Why-You-Should-Try-Gemini-Neon-Even-if-You-Love-Fable-e3sod5e</link>
-</item>
-<item>
-<title>Sat Nov 21 · 2/2 · Real Kyper &amp; Bourne: Player-Coach Relationships + Ovechkin&#x27;s Final Year Pace with Kirk Muller</title>
-<guid isPermaLink="false">drive-2026-11-21-a36d0777-1294-4b15-8bc5-bb3a69789c30</guid>
-<pubDate>Sat, 21 Nov 2026 04:59:00 -0500</pubDate>
-<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/2ace314d-251f-43ae-98d0-a739c608c0bd/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=2ace314d-251f-43ae-98d0-a739c608c0bd&amp;feed=4jXBOWgY" length="47917893" type="audio/mpeg"/>
-<itunes:duration>2994</itunes:duration>
 <link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
 </item>
 </channel>
