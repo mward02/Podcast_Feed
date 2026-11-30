@@ -49,7 +49,8 @@
    "dfb28d5f-6607-44ac-b6ce-ab4f2582886d",
    "686ac867-b3c2-4fbf-b575-0e6e19b10291",
    "eda4b892-9917-49c9-b82e-6a2f5e6ac0c0",
-   "e0311f40-51e2-4229-bf19-f3825d740d32"
+   "e0311f40-51e2-4229-bf19-f3825d740d32",
+   "df131351-60ea-48d2-86fb-eb2a9bdfc0f7"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -106,7 +107,8 @@
    "cd4e2f47-0e39-4cc9-9724-c5665099cdfd",
    "b9fae95d-6000-49dc-942d-5ab9d02b7149",
    "86362c65-f3c0-4b50-8142-702c70b0d4f3",
-   "8bade3c9-cc86-460d-a654-0798318895a1"
+   "8bade3c9-cc86-460d-a654-0798318895a1",
+   "80d3cc68-fd51-4255-a9fb-e4f1d2920c8c"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -140,40 +142,11 @@
    "4f7dfef0-5bd7-4207-853c-3bdb8bb13e0a",
    "5a30e07e-ba58-48d0-afc3-a180487ea98d",
    "a33b3188-9e7f-49f3-a2a4-c9c9b2a0926c",
-   "e7692bdb-f1bb-4d93-ac8c-e75155334f32"
+   "e7692bdb-f1bb-4d93-ac8c-e75155334f32",
+   "0c86d998-3504-4367-a3e2-d591cdaafe19"
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "ee0abf6d-236e-41af-a05a-bb80ecde9cb3",
-   "title": "When AI Labs Rival Nations",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/129896650/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2F437343034-44100-2-37ce59be96df6.mp3",
-   "length": "23974137",
-   "type": "audio/mpeg",
-   "published": "2026-11-22T12:41:07+00:00",
-   "secs": 1498,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/When-AI-Labs-Rival-Nations-e3sqkoa",
-   "day": "2026-11-22",
-   "slot": 1,
-   "of": 2,
-   "pubdate": "2026-11-22T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "5c3b4c40-50ce-4e1c-b8d8-882ac4f0b6ea",
-   "title": "Leafs Hour: McKenna's Confidence + the White-Hot Wild",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/7e6027ca-3b85-48b5-9d29-e77985f57602/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=7e6027ca-3b85-48b5-9d29-e77985f57602&feed=4jXBOWgY",
-   "length": "47858125",
-   "type": "audio/mpeg",
-   "published": "2026-11-12T22:00:36+00:00",
-   "secs": 2991,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-11-22",
-   "slot": 2,
-   "of": 2,
-   "pubdate": "2026-11-22T04:59:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "fd57e298-f35e-4240-99a3-79a0c6e8ca2c",
@@ -413,6 +386,51 @@
    "slot": 2,
    "of": 2,
    "pubdate": "2026-11-29T04:59:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "df131351-60ea-48d2-86fb-eb2a9bdfc0f7",
+   "title": "AI Acceleration Controversies",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/130403137/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438028222-44100-2-9e5a9cc9efcb28.mp3",
+   "length": "25376390",
+   "type": "audio/mpeg",
+   "published": "2026-11-30T20:11:05+00:00",
+   "secs": 1585,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Acceleration-Controversies-e3ta3c1",
+   "day": "2026-11-30",
+   "slot": 1,
+   "of": 3,
+   "pubdate": "2026-11-30T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "80d3cc68-fd51-4255-a9fb-e4f1d2920c8c",
+   "title": "Leafs Hour: Hiller on the Hot Seat",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/9d420c3f-1ae8-43bb-83b6-7c118a0e2c50/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=9d420c3f-1ae8-43bb-83b6-7c118a0e2c50&feed=4jXBOWgY",
+   "length": "47890726",
+   "type": "audio/mpeg",
+   "published": "2026-11-20T22:00:04+00:00",
+   "secs": 2993,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-11-30",
+   "slot": 2,
+   "of": 3,
+   "pubdate": "2026-11-30T04:59:00-05:00"
+  },
+  {
+   "show": "MrBallen",
+   "guid": "0c86d998-3504-4367-a3e2-d591cdaafe19",
+   "title": "Night In (PODCAST EXCLUSIVE EPISODE)",
+   "url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/32b15e9f-30ee-40eb-9e9e-6e045273d5c9/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=32b15e9f-30ee-40eb-9e9e-6e045273d5c9&feed=dloY8UYJ",
+   "length": "38910047",
+   "type": "audio/mpeg",
+   "published": "2026-11-30T08:00:00+00:00",
+   "secs": 2431,
+   "link": "https://ballenstudios.com/",
+   "day": "2026-11-30",
+   "slot": 3,
+   "of": 3,
+   "pubdate": "2026-11-30T04:58:00-05:00"
   }
  ]
 }
