@@ -50,7 +50,8 @@
    "686ac867-b3c2-4fbf-b575-0e6e19b10291",
    "eda4b892-9917-49c9-b82e-6a2f5e6ac0c0",
    "e0311f40-51e2-4229-bf19-f3825d740d32",
-   "df131351-60ea-48d2-86fb-eb2a9bdfc0f7"
+   "df131351-60ea-48d2-86fb-eb2a9bdfc0f7",
+   "b134f7d3-6a56-4c2f-8958-40d9cd0bba4b"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -108,7 +109,8 @@
    "b9fae95d-6000-49dc-942d-5ab9d02b7149",
    "86362c65-f3c0-4b50-8142-702c70b0d4f3",
    "8bade3c9-cc86-460d-a654-0798318895a1",
-   "80d3cc68-fd51-4255-a9fb-e4f1d2920c8c"
+   "80d3cc68-fd51-4255-a9fb-e4f1d2920c8c",
+   "ee327a27-745e-4fd9-babf-eec6e5513737"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -147,51 +149,6 @@
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "fd57e298-f35e-4240-99a3-79a0c6e8ca2c",
-   "title": "Too Big to Fire: Jensen Huang Is Back as Nvidia CEO",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/129969396/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F437442747-44100-2-331e70c28ee87.mp3",
-   "length": "23767248",
-   "type": "audio/mpeg",
-   "published": "2026-11-23T18:23:30+00:00",
-   "secs": 1485,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Too-Big-to-Fire-Jensen-Huang-Is-Back-as-Nvidia-CEO-e3ssrpk",
-   "day": "2026-11-23",
-   "slot": 1,
-   "of": 2,
-   "pubdate": "2026-11-23T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "07ebf54e-3056-4186-a3b2-9316cde0b9f8",
-   "title": "Leafs Hour: Homesick",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/1b7d7455-1cc5-4887-988d-e6c30a8e86ae/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=1b7d7455-1cc5-4887-988d-e6c30a8e86ae&feed=4jXBOWgY",
-   "length": "47894487",
-   "type": "audio/mpeg",
-   "published": "2026-11-13T21:59:45+00:00",
-   "secs": 2993,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-11-23",
-   "slot": 2,
-   "of": 2,
-   "pubdate": "2026-11-23T04:59:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "c3676b61-fb86-497d-acc4-ac41666534f0",
-   "title": "Leafs Hour: Lotta Losses",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/0b275087-917d-4028-a20a-b1a8aa9ae750/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=0b275087-917d-4028-a20a-b1a8aa9ae750&feed=4jXBOWgY",
-   "length": "47927924",
-   "type": "audio/mpeg",
-   "published": "2026-11-16T22:00:45+00:00",
-   "secs": 2995,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-11-24",
-   "slot": 1,
-   "of": 1,
-   "pubdate": "2026-11-24T05:00:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "43f659d9-6f1b-4b0e-9478-278aa059b338",
@@ -431,6 +388,36 @@
    "slot": 3,
    "of": 3,
    "pubdate": "2026-11-30T04:58:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "b134f7d3-6a56-4c2f-8958-40d9cd0bba4b",
+   "title": "OpenAI Says the Future Must Stay in Human Hands",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/130474180/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438127050-44100-2-9bb14fe71d8b78.mp3",
+   "length": "29132590",
+   "type": "audio/mpeg",
+   "published": "2026-12-01T20:40:31+00:00",
+   "secs": 1820,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/OpenAI-Says-the-Future-Must-Stay-in-Human-Hands-e3tc8o4",
+   "day": "2026-12-02",
+   "slot": 1,
+   "of": 2,
+   "pubdate": "2026-12-02T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "ee327a27-745e-4fd9-babf-eec6e5513737",
+   "title": "Leafs Hour: Approaching Historic Lows",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/ece58248-0dda-45a8-a454-70541b125408/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=ece58248-0dda-45a8-a454-70541b125408&feed=4jXBOWgY",
+   "length": "47912460",
+   "type": "audio/mpeg",
+   "published": "2026-11-23T22:00:10+00:00",
+   "secs": 2994,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-02",
+   "slot": 2,
+   "of": 2,
+   "pubdate": "2026-12-02T04:59:00-05:00"
   }
  ]
 }
