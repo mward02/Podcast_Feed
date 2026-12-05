@@ -53,7 +53,8 @@
    "df131351-60ea-48d2-86fb-eb2a9bdfc0f7",
    "b134f7d3-6a56-4c2f-8958-40d9cd0bba4b",
    "1526504f-6a06-48bd-a396-84fa2f8c7e14",
-   "4863c590-8341-42a3-aab1-acf32b17224c"
+   "4863c590-8341-42a3-aab1-acf32b17224c",
+   "d4e36606-4c1b-4eed-8453-5183e1bc2c82"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -114,7 +115,8 @@
    "80d3cc68-fd51-4255-a9fb-e4f1d2920c8c",
    "ee327a27-745e-4fd9-babf-eec6e5513737",
    "fc59932a-c8a8-4d90-8d82-37dad46ff333",
-   "5ede6694-97de-4f75-8696-6383ced4c316"
+   "5ede6694-97de-4f75-8696-6383ced4c316",
+   "7718ea48-472c-455a-85ee-c07ef2760d72"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -151,55 +153,11 @@
    "e7692bdb-f1bb-4d93-ac8c-e75155334f32",
    "0c86d998-3504-4367-a3e2-d591cdaafe19",
    "54e891dd-a3c7-4314-b014-18428004f62d",
-   "c55f312e-cba3-4a0e-9409-8afe0598f843"
+   "c55f312e-cba3-4a0e-9409-8afe0598f843",
+   "d8850a1c-48f7-4617-a8a9-90408e3dcc3e"
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "686ac867-b3c2-4fbf-b575-0e6e19b10291",
-   "title": "AI is Too Big to Fail",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/130211103/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F437768288-44100-2-88439098df2f68.mp3",
-   "length": "26200606",
-   "type": "audio/mpeg",
-   "published": "2026-11-27T18:00:01+00:00",
-   "secs": 1637,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-is-Too-Big-to-Fail-e3t47qv",
-   "day": "2026-11-27",
-   "slot": 1,
-   "of": 3,
-   "pubdate": "2026-11-27T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "b9fae95d-6000-49dc-942d-5ab9d02b7149",
-   "title": "Vally's View: Is It Devon Levi's Net? + Bobrovsky By the Numbers",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/101dd59e-e7cc-497d-9879-2736f5cc745e/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=101dd59e-e7cc-497d-9879-2736f5cc745e&feed=4jXBOWgY",
-   "length": "47756561",
-   "type": "audio/mpeg",
-   "published": "2026-11-17T22:59:30+00:00",
-   "secs": 2984,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-11-27",
-   "slot": 2,
-   "of": 3,
-   "pubdate": "2026-11-27T04:59:00-05:00"
-  },
-  {
-   "show": "MrBallen",
-   "guid": "e7692bdb-f1bb-4d93-ac8c-e75155334f32",
-   "title": "The Last Sound You Hear (PODCAST EXCLUSIVE EPISODE)",
-   "url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/98bf16ed-d8a2-43ce-9bb8-26117da993a8/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=98bf16ed-d8a2-43ce-9bb8-26117da993a8&feed=dloY8UYJ",
-   "length": "33929409",
-   "type": "audio/mpeg",
-   "published": "2026-11-27T08:00:00+00:00",
-   "secs": 2120,
-   "link": "https://ballenstudios.com/",
-   "day": "2026-11-27",
-   "slot": 3,
-   "of": 3,
-   "pubdate": "2026-11-27T04:58:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "eda4b892-9917-49c9-b82e-6a2f5e6ac0c0",
@@ -424,6 +382,51 @@
    "slot": 3,
    "of": 3,
    "pubdate": "2026-12-04T04:58:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "d4e36606-4c1b-4eed-8453-5183e1bc2c82",
+   "title": "What the NSA\u2019s Warning About AI and Encryption Actually Means",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/130704303/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438443593-44100-2-12880b5bc596e.mp3",
+   "length": "30979551",
+   "type": "audio/mpeg",
+   "published": "2026-12-04T21:58:33+00:00",
+   "secs": 1936,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff",
+   "day": "2026-12-05",
+   "slot": 1,
+   "of": 3,
+   "pubdate": "2026-12-05T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "7718ea48-472c-455a-85ee-c07ef2760d72",
+   "title": "Leafs Hour: Confusion in the Crease",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/db0938ca-c40a-48f7-8475-bdf55b2734cc/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=db0938ca-c40a-48f7-8475-bdf55b2734cc&feed=4jXBOWgY",
+   "length": "47910370",
+   "type": "audio/mpeg",
+   "published": "2026-11-25T22:00:06+00:00",
+   "secs": 2994,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-05",
+   "slot": 2,
+   "of": 3,
+   "pubdate": "2026-12-05T04:59:00-05:00"
+  },
+  {
+   "show": "MrBallen",
+   "guid": "d8850a1c-48f7-4617-a8a9-90408e3dcc3e",
+   "title": "The Last Warning (PODCAST EXCLUSIVE EPISODE)",
+   "url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/747b46fb-ae24-4d2a-be5f-68133135eb0b/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=747b46fb-ae24-4d2a-be5f-68133135eb0b&feed=dloY8UYJ",
+   "length": "27253547",
+   "type": "audio/mpeg",
+   "published": "2026-12-04T08:00:00+00:00",
+   "secs": 1702,
+   "link": "https://ballenstudios.com/",
+   "day": "2026-12-05",
+   "slot": 3,
+   "of": 3,
+   "pubdate": "2026-12-05T04:58:00-05:00"
   }
  ]
 }
