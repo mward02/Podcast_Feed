@@ -54,7 +54,8 @@
    "b134f7d3-6a56-4c2f-8958-40d9cd0bba4b",
    "1526504f-6a06-48bd-a396-84fa2f8c7e14",
    "4863c590-8341-42a3-aab1-acf32b17224c",
-   "d4e36606-4c1b-4eed-8453-5183e1bc2c82"
+   "d4e36606-4c1b-4eed-8453-5183e1bc2c82",
+   "555bf826-04a3-41c1-b991-cb73c1a122c0"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -116,7 +117,8 @@
    "ee327a27-745e-4fd9-babf-eec6e5513737",
    "fc59932a-c8a8-4d90-8d82-37dad46ff333",
    "5ede6694-97de-4f75-8696-6383ced4c316",
-   "7718ea48-472c-455a-85ee-c07ef2760d72"
+   "7718ea48-472c-455a-85ee-c07ef2760d72",
+   "a28eac19-570b-44d9-b863-1861f543b7d9"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -158,36 +160,6 @@
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "eda4b892-9917-49c9-b82e-6a2f5e6ac0c0",
-   "title": "How to Talk About AI with Your Family",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/130122747/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437646451-44100-2-5bfe36b839b42.mp3",
-   "length": "26860563",
-   "type": "audio/mpeg",
-   "published": "2026-11-25T21:41:57+00:00",
-   "secs": 1678,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-to-Talk-About-AI-with-Your-Family-e3t1hhr",
-   "day": "2026-11-28",
-   "slot": 1,
-   "of": 2,
-   "pubdate": "2026-11-28T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "86362c65-f3c0-4b50-8142-702c70b0d4f3",
-   "title": "Leafs Hour: Splitting the Losing Streak Blame Pie",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/96c5e322-c349-460f-a3ed-a170f933421d/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=96c5e322-c349-460f-a3ed-a170f933421d&feed=4jXBOWgY",
-   "length": "47909116",
-   "type": "audio/mpeg",
-   "published": "2026-11-18T22:01:25+00:00",
-   "secs": 2994,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-11-28",
-   "slot": 2,
-   "of": 2,
-   "pubdate": "2026-11-28T04:59:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "e0311f40-51e2-4229-bf19-f3825d740d32",
@@ -427,6 +399,36 @@
    "slot": 3,
    "of": 3,
    "pubdate": "2026-12-05T04:58:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "555bf826-04a3-41c1-b991-cb73c1a122c0",
+   "title": "15 Ways to Do More With AI Right Now",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/130786618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F438557751-44100-2-b977877432cd28.mp3",
+   "length": "24140067",
+   "type": "audio/mpeg",
+   "published": "2026-12-06T14:23:06+00:00",
+   "secs": 1508,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-Ways-to-Do-More-With-AI-Right-Now-e3tlprq",
+   "day": "2026-12-06",
+   "slot": 1,
+   "of": 2,
+   "pubdate": "2026-12-06T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "a28eac19-570b-44d9-b863-1861f543b7d9",
+   "title": "Leafs Hour: What Willy's Demotion Means for His Future",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/c9eb8e46-43aa-4eef-b879-721613ec5183/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=c9eb8e46-43aa-4eef-b879-721613ec5183&feed=4jXBOWgY",
+   "length": "47911206",
+   "type": "audio/mpeg",
+   "published": "2026-11-26T22:00:53+00:00",
+   "secs": 2994,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-06",
+   "slot": 2,
+   "of": 2,
+   "pubdate": "2026-12-06T04:59:00-05:00"
   }
  ]
 }
