@@ -7,7 +7,15 @@
 <description>Daily drive playlist, rebuilt every morning.</description>
 <itunes:author>Matt</itunes:author>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Mon, 07 Dec 2026 17:40:56 -0500</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 16:15:17 -0500</lastBuildDate>
+<item>
+<title>Tue Dec 8 · 1/1 · Real Kyper &amp; Bourne: Leafs Hour: Mats Backs Hiller</title>
+<guid isPermaLink="false">drive-2026-12-08-7dddd5c1-0b0d-40c9-8f6d-4864434b0559</guid>
+<pubDate>Tue, 08 Dec 2026 05:00:00 -0500</pubDate>
+<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/c2a5d1a0-a71c-4dd9-9840-47896a0ad89e/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=c2a5d1a0-a71c-4dd9-9840-47896a0ad89e&amp;feed=4jXBOWgY" length="47822180" type="audio/mpeg"/>
+<itunes:duration>2988</itunes:duration>
+<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
+</item>
 <item>
 <title>Mon Dec 7 · 1/3 · AI Daily Brief: AI Reignites the Fight Over Who Controls Encryption</title>
 <guid isPermaLink="false">drive-2026-12-07-e5b7a660-1bc9-4b51-966d-ddf3c1c1ef8b</guid>
@@ -135,30 +143,6 @@
 <enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/ece58248-0dda-45a8-a454-70541b125408/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=ece58248-0dda-45a8-a454-70541b125408&amp;feed=4jXBOWgY" length="47912460" type="audio/mpeg"/>
 <itunes:duration>2994</itunes:duration>
 <link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
-</item>
-<item>
-<title>Mon Nov 30 · 1/3 · AI Daily Brief: AI Acceleration Controversies</title>
-<guid isPermaLink="false">drive-2026-11-30-df131351-60ea-48d2-86fb-eb2a9bdfc0f7</guid>
-<pubDate>Mon, 30 Nov 2026 05:00:00 -0500</pubDate>
-<enclosure url="https://anchor.fm/s/f7cac464/podcast/play/130403137/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438028222-44100-2-9e5a9cc9efcb28.mp3" length="25376390" type="audio/mpeg"/>
-<itunes:duration>1585</itunes:duration>
-<link>https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Acceleration-Controversies-e3ta3c1</link>
-</item>
-<item>
-<title>Mon Nov 30 · 2/3 · Real Kyper &amp; Bourne: Leafs Hour: Hiller on the Hot Seat</title>
-<guid isPermaLink="false">drive-2026-11-30-80d3cc68-fd51-4255-a9fb-e4f1d2920c8c</guid>
-<pubDate>Mon, 30 Nov 2026 04:59:00 -0500</pubDate>
-<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/9d420c3f-1ae8-43bb-83b6-7c118a0e2c50/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=9d420c3f-1ae8-43bb-83b6-7c118a0e2c50&amp;feed=4jXBOWgY" length="47890726" type="audio/mpeg"/>
-<itunes:duration>2993</itunes:duration>
-<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
-</item>
-<item>
-<title>Mon Nov 30 · 3/3 · MrBallen: Night In (PODCAST EXCLUSIVE EPISODE)</title>
-<guid isPermaLink="false">drive-2026-11-30-0c86d998-3504-4367-a3e2-d591cdaafe19</guid>
-<pubDate>Mon, 30 Nov 2026 04:58:00 -0500</pubDate>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/32b15e9f-30ee-40eb-9e9e-6e045273d5c9/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&amp;awEpisodeId=32b15e9f-30ee-40eb-9e9e-6e045273d5c9&amp;feed=dloY8UYJ" length="38910047" type="audio/mpeg"/>
-<itunes:duration>2431</itunes:duration>
-<link>https://ballenstudios.com/</link>
 </item>
 </channel>
 </rss>

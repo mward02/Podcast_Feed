@@ -120,7 +120,8 @@
    "5ede6694-97de-4f75-8696-6383ced4c316",
    "7718ea48-472c-455a-85ee-c07ef2760d72",
    "a28eac19-570b-44d9-b863-1861f543b7d9",
-   "6a024e16-78aa-4103-97f5-4f91baa49904"
+   "6a024e16-78aa-4103-97f5-4f91baa49904",
+   "7dddd5c1-0b0d-40c9-8f6d-4864434b0559"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -163,51 +164,6 @@
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "df131351-60ea-48d2-86fb-eb2a9bdfc0f7",
-   "title": "AI Acceleration Controversies",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/130403137/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438028222-44100-2-9e5a9cc9efcb28.mp3",
-   "length": "25376390",
-   "type": "audio/mpeg",
-   "published": "2026-11-30T20:11:05+00:00",
-   "secs": 1585,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Acceleration-Controversies-e3ta3c1",
-   "day": "2026-11-30",
-   "slot": 1,
-   "of": 3,
-   "pubdate": "2026-11-30T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "80d3cc68-fd51-4255-a9fb-e4f1d2920c8c",
-   "title": "Leafs Hour: Hiller on the Hot Seat",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/9d420c3f-1ae8-43bb-83b6-7c118a0e2c50/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=9d420c3f-1ae8-43bb-83b6-7c118a0e2c50&feed=4jXBOWgY",
-   "length": "47890726",
-   "type": "audio/mpeg",
-   "published": "2026-11-20T22:00:04+00:00",
-   "secs": 2993,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-11-30",
-   "slot": 2,
-   "of": 3,
-   "pubdate": "2026-11-30T04:59:00-05:00"
-  },
-  {
-   "show": "MrBallen",
-   "guid": "0c86d998-3504-4367-a3e2-d591cdaafe19",
-   "title": "Night In (PODCAST EXCLUSIVE EPISODE)",
-   "url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/32b15e9f-30ee-40eb-9e9e-6e045273d5c9/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=32b15e9f-30ee-40eb-9e9e-6e045273d5c9&feed=dloY8UYJ",
-   "length": "38910047",
-   "type": "audio/mpeg",
-   "published": "2026-11-30T08:00:00+00:00",
-   "secs": 2431,
-   "link": "https://ballenstudios.com/",
-   "day": "2026-11-30",
-   "slot": 3,
-   "of": 3,
-   "pubdate": "2026-11-30T04:58:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "b134f7d3-6a56-4c2f-8958-40d9cd0bba4b",
@@ -447,6 +403,21 @@
    "slot": 3,
    "of": 3,
    "pubdate": "2026-12-07T04:58:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "7dddd5c1-0b0d-40c9-8f6d-4864434b0559",
+   "title": "Leafs Hour: Mats Backs Hiller",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/c2a5d1a0-a71c-4dd9-9840-47896a0ad89e/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=c2a5d1a0-a71c-4dd9-9840-47896a0ad89e&feed=4jXBOWgY",
+   "length": "47822180",
+   "type": "audio/mpeg",
+   "published": "2026-11-30T22:00:46+00:00",
+   "secs": 2988,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-08",
+   "slot": 1,
+   "of": 1,
+   "pubdate": "2026-12-08T05:00:00-05:00"
   }
  ]
 }
