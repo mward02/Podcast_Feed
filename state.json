@@ -56,7 +56,8 @@
    "4863c590-8341-42a3-aab1-acf32b17224c",
    "d4e36606-4c1b-4eed-8453-5183e1bc2c82",
    "555bf826-04a3-41c1-b991-cb73c1a122c0",
-   "e5b7a660-1bc9-4b51-966d-ddf3c1c1ef8b"
+   "e5b7a660-1bc9-4b51-966d-ddf3c1c1ef8b",
+   "904af809-7062-439a-bbf3-befce467ab79"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -121,7 +122,8 @@
    "7718ea48-472c-455a-85ee-c07ef2760d72",
    "a28eac19-570b-44d9-b863-1861f543b7d9",
    "6a024e16-78aa-4103-97f5-4f91baa49904",
-   "7dddd5c1-0b0d-40c9-8f6d-4864434b0559"
+   "7dddd5c1-0b0d-40c9-8f6d-4864434b0559",
+   "b06400d9-be25-46f7-b038-b4e3e1febe70"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -160,7 +162,8 @@
    "54e891dd-a3c7-4314-b014-18428004f62d",
    "c55f312e-cba3-4a0e-9409-8afe0598f843",
    "d8850a1c-48f7-4617-a8a9-90408e3dcc3e",
-   "f438fc6e-7781-4e1a-8c1a-2700a19c2fff"
+   "f438fc6e-7781-4e1a-8c1a-2700a19c2fff",
+   "0ed05166-dbee-414b-aa2e-50c8233cbb21"
   ]
  },
  "items": [
@@ -418,6 +421,51 @@
    "slot": 1,
    "of": 1,
    "pubdate": "2026-12-08T05:00:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "904af809-7062-439a-bbf3-befce467ab79",
+   "title": "Apparently Anthropic Just Solved Math",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/130972178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438815456-44100-2-1a00cfe560b1b.mp3",
+   "length": "25286947",
+   "type": "audio/mpeg",
+   "published": "2026-12-08T22:28:22+00:00",
+   "secs": 1580,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Apparently-Anthropic-Just-Solved-Math-e3trf2i",
+   "day": "2026-12-09",
+   "slot": 1,
+   "of": 3,
+   "pubdate": "2026-12-09T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "b06400d9-be25-46f7-b038-b4e3e1febe70",
+   "title": "Oilers Stars Masking Flaws + Chirping Etiquette",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/263df621-d53b-403b-976a-ebd36fea2858/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=263df621-d53b-403b-976a-ebd36fea2858&feed=4jXBOWgY",
+   "length": "47825942",
+   "type": "audio/mpeg",
+   "published": "2026-11-30T23:00:54+00:00",
+   "secs": 2989,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-09",
+   "slot": 2,
+   "of": 3,
+   "pubdate": "2026-12-09T04:59:00-05:00"
+  },
+  {
+   "show": "MrBallen",
+   "guid": "0ed05166-dbee-414b-aa2e-50c8233cbb21",
+   "title": "The Anticipation is Killing Me (PODCAST EXCLUSIVE EPISODE)",
+   "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/c0f1be15-b235-45cc-8550-984f2bca940b/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=c0f1be15-b235-45cc-8550-984f2bca940b&feed=dloY8UYJ",
+   "length": "31212448",
+   "type": "audio/mpeg",
+   "published": "2026-12-09T08:00:00+00:00",
+   "secs": 1950,
+   "link": "https://ballenstudios.com/",
+   "day": "2026-12-09",
+   "slot": 3,
+   "of": 3,
+   "pubdate": "2026-12-09T04:58:00-05:00"
   }
  ]
 }
