@@ -7,7 +7,31 @@
 <description>Daily drive playlist, rebuilt every morning.</description>
 <itunes:author>Matt</itunes:author>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Wed, 09 Dec 2026 18:58:29 -0500</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 21:27:48 -0500</lastBuildDate>
+<item>
+<title>Thu Dec 10 · 1/3 · AI Daily Brief: I Made 47 Predictions About AI. Here’s How I Did</title>
+<guid isPermaLink="false">drive-2026-12-10-93187876-e8ae-4650-9541-74f8c31a19d6</guid>
+<pubDate>Thu, 10 Dec 2026 05:00:00 -0500</pubDate>
+<enclosure url="https://anchor.fm/s/f7cac464/podcast/play/131115692/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F439018098-44100-2-2f94bc176e547.mp3" length="33834630" type="audio/mpeg"/>
+<itunes:duration>2114</itunes:duration>
+<link>https://podcasters.spotify.com/pod/show/nlw/episodes/I-Made-47-Predictions-About-AI--Heres-How-I-Did-e3tvr7c</link>
+</item>
+<item>
+<title>Thu Dec 10 · 2/3 · Real Kyper &amp; Bourne: Leafs Hour: The McKenna Bump + Seattle Signs Edvinsson</title>
+<guid isPermaLink="false">drive-2026-12-10-07e53195-f2a8-4957-ba4e-1f097d2c06a2</guid>
+<pubDate>Thu, 10 Dec 2026 04:59:00 -0500</pubDate>
+<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/fa6947aa-31fc-4fca-b7a1-fe064604dc17/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=fa6947aa-31fc-4fca-b7a1-fe064604dc17&amp;feed=4jXBOWgY" length="47888636" type="audio/mpeg"/>
+<itunes:duration>2993</itunes:duration>
+<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
+</item>
+<item>
+<title>Thu Dec 10 · 3/3 · MrBallen: The Council</title>
+<guid isPermaLink="false">drive-2026-12-10-0981032e-c3ba-4a48-81c6-b8a9ad5eb58c</guid>
+<pubDate>Thu, 10 Dec 2026 04:58:00 -0500</pubDate>
+<enclosure url="https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/89c848b6-b6e3-428e-9ae0-33e34f24b387/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&amp;awEpisodeId=89c848b6-b6e3-428e-9ae0-33e34f24b387&amp;feed=dloY8UYJ" length="23205136" type="audio/mpeg"/>
+<itunes:duration>1450</itunes:duration>
+<link>https://ballenstudios.com/</link>
+</item>
 <item>
 <title>Wed Dec 9 · 1/3 · AI Daily Brief: Apparently Anthropic Just Solved Math</title>
 <guid isPermaLink="false">drive-2026-12-09-904af809-7062-439a-bbf3-befce467ab79</guid>
@@ -151,22 +175,6 @@
 <enclosure url="https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/283e0b68-0b32-45b8-852d-757b644b7ad2/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&amp;awEpisodeId=283e0b68-0b32-45b8-852d-757b644b7ad2&amp;feed=dloY8UYJ" length="28732901" type="audio/mpeg"/>
 <itunes:duration>1795</itunes:duration>
 <link>https://ballenstudios.com/</link>
-</item>
-<item>
-<title>Wed Dec 2 · 1/2 · AI Daily Brief: OpenAI Says the Future Must Stay in Human Hands</title>
-<guid isPermaLink="false">drive-2026-12-02-b134f7d3-6a56-4c2f-8958-40d9cd0bba4b</guid>
-<pubDate>Wed, 02 Dec 2026 05:00:00 -0500</pubDate>
-<enclosure url="https://anchor.fm/s/f7cac464/podcast/play/130474180/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438127050-44100-2-9bb14fe71d8b78.mp3" length="29132590" type="audio/mpeg"/>
-<itunes:duration>1820</itunes:duration>
-<link>https://podcasters.spotify.com/pod/show/nlw/episodes/OpenAI-Says-the-Future-Must-Stay-in-Human-Hands-e3tc8o4</link>
-</item>
-<item>
-<title>Wed Dec 2 · 2/2 · Real Kyper &amp; Bourne: Leafs Hour: Approaching Historic Lows</title>
-<guid isPermaLink="false">drive-2026-12-02-ee327a27-745e-4fd9-babf-eec6e5513737</guid>
-<pubDate>Wed, 02 Dec 2026 04:59:00 -0500</pubDate>
-<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/ece58248-0dda-45a8-a454-70541b125408/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=ece58248-0dda-45a8-a454-70541b125408&amp;feed=4jXBOWgY" length="47912460" type="audio/mpeg"/>
-<itunes:duration>2994</itunes:duration>
-<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
 </item>
 </channel>
 </rss>
