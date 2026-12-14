@@ -60,7 +60,8 @@
    "904af809-7062-439a-bbf3-befce467ab79",
    "93187876-e8ae-4650-9541-74f8c31a19d6",
    "d16a14ff-c811-4f1a-8f46-b21f7984c0dd",
-   "78f72532-0f56-4dfd-80b3-c2ba98f9f3fc"
+   "78f72532-0f56-4dfd-80b3-c2ba98f9f3fc",
+   "bd82de8e-8042-4425-91f3-348418a1b228"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -129,7 +130,8 @@
    "b06400d9-be25-46f7-b038-b4e3e1febe70",
    "07e53195-f2a8-4957-ba4e-1f097d2c06a2",
    "e924e471-8a09-40aa-b53b-5fb45fcf7d08",
-   "8185b81e-c683-4ef2-a272-b145498e03d9"
+   "8185b81e-c683-4ef2-a272-b145498e03d9",
+   "7f021999-ad54-4379-951e-1c857997f8f4"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -175,51 +177,6 @@
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "d4e36606-4c1b-4eed-8453-5183e1bc2c82",
-   "title": "What the NSA\u2019s Warning About AI and Encryption Actually Means",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/130704303/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438443593-44100-2-12880b5bc596e.mp3",
-   "length": "30979551",
-   "type": "audio/mpeg",
-   "published": "2026-12-04T21:58:33+00:00",
-   "secs": 1936,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff",
-   "day": "2026-12-05",
-   "slot": 1,
-   "of": 3,
-   "pubdate": "2026-12-05T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "7718ea48-472c-455a-85ee-c07ef2760d72",
-   "title": "Leafs Hour: Confusion in the Crease",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/db0938ca-c40a-48f7-8475-bdf55b2734cc/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=db0938ca-c40a-48f7-8475-bdf55b2734cc&feed=4jXBOWgY",
-   "length": "47910370",
-   "type": "audio/mpeg",
-   "published": "2026-11-25T22:00:06+00:00",
-   "secs": 2994,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-12-05",
-   "slot": 2,
-   "of": 3,
-   "pubdate": "2026-12-05T04:59:00-05:00"
-  },
-  {
-   "show": "MrBallen",
-   "guid": "d8850a1c-48f7-4617-a8a9-90408e3dcc3e",
-   "title": "The Last Warning (PODCAST EXCLUSIVE EPISODE)",
-   "url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/747b46fb-ae24-4d2a-be5f-68133135eb0b/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=747b46fb-ae24-4d2a-be5f-68133135eb0b&feed=dloY8UYJ",
-   "length": "27253547",
-   "type": "audio/mpeg",
-   "published": "2026-12-04T08:00:00+00:00",
-   "secs": 1702,
-   "link": "https://ballenstudios.com/",
-   "day": "2026-12-05",
-   "slot": 3,
-   "of": 3,
-   "pubdate": "2026-12-05T04:58:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "555bf826-04a3-41c1-b991-cb73c1a122c0",
@@ -474,6 +431,36 @@
    "slot": 2,
    "of": 2,
    "pubdate": "2026-12-12T04:59:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "bd82de8e-8042-4425-91f3-348418a1b228",
+   "title": "The AI Gap Is Becoming a Chasm",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/131295421/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439261921-44100-2-bd07d41c652a58.mp3",
+   "length": "25093432",
+   "type": "audio/mpeg",
+   "published": "2026-12-13T13:13:35+00:00",
+   "secs": 1568,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant",
+   "day": "2026-12-13",
+   "slot": 1,
+   "of": 2,
+   "pubdate": "2026-12-13T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "7f021999-ad54-4379-951e-1c857997f8f4",
+   "title": "Leafs Hour: Bobrovsky's Florida Test",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/e9987a42-1035-4fd8-8508-5f969ce8d043/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=e9987a42-1035-4fd8-8508-5f969ce8d043&feed=4jXBOWgY",
+   "length": "47902429",
+   "type": "audio/mpeg",
+   "published": "2026-12-03T22:00:35+00:00",
+   "secs": 2993,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-13",
+   "slot": 2,
+   "of": 2,
+   "pubdate": "2026-12-13T04:59:00-05:00"
   }
  ]
 }
