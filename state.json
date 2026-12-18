@@ -64,7 +64,8 @@
    "bd82de8e-8042-4425-91f3-348418a1b228",
    "a34f07d9-3905-47a5-9921-7e38cbcb0d8a",
    "5d32ad02-471e-4999-b1b7-333e5be87423",
-   "8e380bd4-6b56-4235-a8e7-3be5ea127eb2"
+   "8e380bd4-6b56-4235-a8e7-3be5ea127eb2",
+   "cbf59778-6e79-4db3-81fc-3e9a2ad892c7"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -137,7 +138,8 @@
    "7f021999-ad54-4379-951e-1c857997f8f4",
    "86f3bc88-8a85-4a02-9a83-e47f55a3432a",
    "a51e1433-47e1-416a-a740-5d342737825b",
-   "0c1624ce-0a3d-4fd0-a1d3-8b83af953caa"
+   "0c1624ce-0a3d-4fd0-a1d3-8b83af953caa",
+   "34e112ee-e477-4758-9d6d-e04f68377037"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -182,55 +184,11 @@
    "7a58ecff-e0ef-41ce-8592-f124269f21d0",
    "7beea0c3-1251-405b-8d10-cf45ca102263",
    "e7f96b8d-fcbb-4ad6-b807-ad80289ec322",
-   "8aab5ea0-4572-4966-a01b-ce6118fd2ec5"
+   "8aab5ea0-4572-4966-a01b-ce6118fd2ec5",
+   "d881d737-daf6-4c1e-9c33-84b9ffb44315"
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "93187876-e8ae-4650-9541-74f8c31a19d6",
-   "title": "I Made 47 Predictions About AI. Here\u2019s How I Did",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/131115692/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F439018098-44100-2-2f94bc176e547.mp3",
-   "length": "33834630",
-   "type": "audio/mpeg",
-   "published": "2026-12-10T21:33:50+00:00",
-   "secs": 2114,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/I-Made-47-Predictions-About-AI--Heres-How-I-Did-e3tvr7c",
-   "day": "2026-12-10",
-   "slot": 1,
-   "of": 3,
-   "pubdate": "2026-12-10T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "07e53195-f2a8-4957-ba4e-1f097d2c06a2",
-   "title": "Leafs Hour: The McKenna Bump + Seattle Signs Edvinsson",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/fa6947aa-31fc-4fca-b7a1-fe064604dc17/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=fa6947aa-31fc-4fca-b7a1-fe064604dc17&feed=4jXBOWgY",
-   "length": "47888636",
-   "type": "audio/mpeg",
-   "published": "2026-12-01T22:00:46+00:00",
-   "secs": 2993,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-12-10",
-   "slot": 2,
-   "of": 3,
-   "pubdate": "2026-12-10T04:59:00-05:00"
-  },
-  {
-   "show": "MrBallen",
-   "guid": "0981032e-c3ba-4a48-81c6-b8a9ad5eb58c",
-   "title": "The Council",
-   "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/89c848b6-b6e3-428e-9ae0-33e34f24b387/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=89c848b6-b6e3-428e-9ae0-33e34f24b387&feed=dloY8UYJ",
-   "length": "23205136",
-   "type": "audio/mpeg",
-   "published": "2026-12-10T08:00:00+00:00",
-   "secs": 1450,
-   "link": "https://ballenstudios.com/",
-   "day": "2026-12-10",
-   "slot": 3,
-   "of": 3,
-   "pubdate": "2026-12-10T04:58:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "d16a14ff-c811-4f1a-8f46-b21f7984c0dd",
@@ -470,6 +428,51 @@
    "slot": 3,
    "of": 3,
    "pubdate": "2026-12-17T04:58:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "cbf59778-6e79-4db3-81fc-3e9a2ad892c7",
+   "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/131637927/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439735660-44100-2-74ea514555bab.mp3",
+   "length": "26735594",
+   "type": "audio/mpeg",
+   "published": "2026-12-17T20:08:59+00:00",
+   "secs": 1670,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77",
+   "day": "2026-12-18",
+   "slot": 1,
+   "of": 3,
+   "pubdate": "2026-12-18T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "34e112ee-e477-4758-9d6d-e04f68377037",
+   "title": "Vally's View: Who Are the True Contenders?",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/68028ebf-5b6a-4b03-a576-b27df44270b6/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=68028ebf-5b6a-4b03-a576-b27df44270b6&feed=4jXBOWgY",
+   "length": "47937119",
+   "type": "audio/mpeg",
+   "published": "2026-12-08T22:59:44+00:00",
+   "secs": 2996,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-18",
+   "slot": 2,
+   "of": 3,
+   "pubdate": "2026-12-18T04:59:00-05:00"
+  },
+  {
+   "show": "MrBallen",
+   "guid": "d881d737-daf6-4c1e-9c33-84b9ffb44315",
+   "title": "A Grave Mistake (PODCAST EXCLUSIVE EPISODE)",
+   "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/8b5ebb52-85d8-4fd6-aef7-8a50925632b8/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=8b5ebb52-85d8-4fd6-aef7-8a50925632b8&feed=dloY8UYJ",
+   "length": "25498946",
+   "type": "audio/mpeg",
+   "published": "2026-12-18T08:00:00+00:00",
+   "secs": 1593,
+   "link": "https://ballenstudios.com/",
+   "day": "2026-12-18",
+   "slot": 3,
+   "of": 3,
+   "pubdate": "2026-12-18T04:58:00-05:00"
   }
  ]
 }
