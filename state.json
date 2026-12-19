@@ -65,7 +65,8 @@
    "a34f07d9-3905-47a5-9921-7e38cbcb0d8a",
    "5d32ad02-471e-4999-b1b7-333e5be87423",
    "8e380bd4-6b56-4235-a8e7-3be5ea127eb2",
-   "cbf59778-6e79-4db3-81fc-3e9a2ad892c7"
+   "cbf59778-6e79-4db3-81fc-3e9a2ad892c7",
+   "bb7af610-c182-4d0e-a42e-000384a46989"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -139,7 +140,8 @@
    "86f3bc88-8a85-4a02-9a83-e47f55a3432a",
    "a51e1433-47e1-416a-a740-5d342737825b",
    "0c1624ce-0a3d-4fd0-a1d3-8b83af953caa",
-   "34e112ee-e477-4758-9d6d-e04f68377037"
+   "34e112ee-e477-4758-9d6d-e04f68377037",
+   "60a96892-c045-4691-b338-12ecde5863a9"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -189,51 +191,6 @@
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "d16a14ff-c811-4f1a-8f46-b21f7984c0dd",
-   "title": "An AI Pause Is Becoming a Real Possibility",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/131197672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439130571-44100-2-93e796f7e52048.mp3",
-   "length": "21825827",
-   "type": "audio/mpeg",
-   "published": "2026-12-11T22:03:58+00:00",
-   "secs": 1364,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98",
-   "day": "2026-12-11",
-   "slot": 1,
-   "of": 3,
-   "pubdate": "2026-12-11T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "e924e471-8a09-40aa-b53b-5fb45fcf7d08",
-   "title": "Vally's View: The Simon Edvinsson's Offer Sheet Precedent",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/e0e74bb5-8afd-4edb-ba2a-aa65b6741787/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=e0e74bb5-8afd-4edb-ba2a-aa65b6741787&feed=4jXBOWgY",
-   "length": "47920401",
-   "type": "audio/mpeg",
-   "published": "2026-12-01T23:00:22+00:00",
-   "secs": 2994,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-12-11",
-   "slot": 2,
-   "of": 3,
-   "pubdate": "2026-12-11T04:59:00-05:00"
-  },
-  {
-   "show": "MrBallen",
-   "guid": "7a58ecff-e0ef-41ce-8592-f124269f21d0",
-   "title": "Fan Favorite - \"Three's a Crowd\"",
-   "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/edcf24c5-81af-4f42-99d1-cbaf87ed697d/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=edcf24c5-81af-4f42-99d1-cbaf87ed697d&feed=dloY8UYJ",
-   "length": "37878481",
-   "type": "audio/mpeg",
-   "published": "2026-12-11T08:00:00+00:00",
-   "secs": 2366,
-   "link": "https://ballenstudios.com/",
-   "day": "2026-12-11",
-   "slot": 3,
-   "of": 3,
-   "pubdate": "2026-12-11T04:58:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "78f72532-0f56-4dfd-80b3-c2ba98f9f3fc",
@@ -473,6 +430,36 @@
    "slot": 3,
    "of": 3,
    "pubdate": "2026-12-18T04:58:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "bb7af610-c182-4d0e-a42e-000384a46989",
+   "title": "AI Is Moving Faster Than Science Can Keep Up",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/131711281/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439838818-44100-2-2f5aadc7677178.mp3",
+   "length": "29158085",
+   "type": "audio/mpeg",
+   "published": "2026-12-18T20:45:11+00:00",
+   "secs": 1822,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Is-Moving-Faster-Than-Science-Can-Keep-Up-e3ui0rh",
+   "day": "2026-12-19",
+   "slot": 1,
+   "of": 2,
+   "pubdate": "2026-12-19T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "60a96892-c045-4691-b338-12ecde5863a9",
+   "title": "Leafs Hour: Can Bobrovsky Stop his Slide in Dallas?",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/dc304b77-ac48-434e-8cee-5cfd51171c98/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=dc304b77-ac48-434e-8cee-5cfd51171c98&feed=4jXBOWgY",
+   "length": "47897413",
+   "type": "audio/mpeg",
+   "published": "2026-12-09T22:00:49+00:00",
+   "secs": 2993,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-19",
+   "slot": 2,
+   "of": 2,
+   "pubdate": "2026-12-19T04:59:00-05:00"
   }
  ]
 }
