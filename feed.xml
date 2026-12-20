@@ -7,7 +7,23 @@
 <description>Daily drive playlist, rebuilt every morning.</description>
 <itunes:author>Matt</itunes:author>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Sat, 19 Dec 2026 09:55:34 -0500</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 10:10:12 -0500</lastBuildDate>
+<item>
+<title>Sun Dec 20 · 1/2 · AI Daily Brief: 12 Ways Real People Are Using AI</title>
+<guid isPermaLink="false">drive-2026-12-20-9e71de8d-8e5d-4206-a65d-5b2488c8514c</guid>
+<pubDate>Sun, 20 Dec 2026 05:00:00 -0500</pubDate>
+<enclosure url="https://anchor.fm/s/f7cac464/podcast/play/131817412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F439982741-44100-2-35a2e04cf6175.mp3" length="23203003" type="audio/mpeg"/>
+<itunes:duration>1450</itunes:duration>
+<link>https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4</link>
+</item>
+<item>
+<title>Sun Dec 20 · 2/2 · Real Kyper &amp; Bourne: Leafs Hour: Running Out of Time</title>
+<guid isPermaLink="false">drive-2026-12-20-dcf2b56b-f181-48ae-9cc4-2fae16a8a6b1</guid>
+<pubDate>Sun, 20 Dec 2026 04:59:00 -0500</pubDate>
+<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/55a240f0-20b0-4fab-88ff-dcf4427646ce/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=55a240f0-20b0-4fab-88ff-dcf4427646ce&amp;feed=4jXBOWgY" length="47904100" type="audio/mpeg"/>
+<itunes:duration>2993</itunes:duration>
+<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
+</item>
 <item>
 <title>Sat Dec 19 · 1/2 · AI Daily Brief: AI Is Moving Faster Than Science Can Keep Up</title>
 <guid isPermaLink="false">drive-2026-12-19-bb7af610-c182-4d0e-a42e-000384a46989</guid>
@@ -134,22 +150,6 @@
 <pubDate>Sun, 13 Dec 2026 04:59:00 -0500</pubDate>
 <enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/e9987a42-1035-4fd8-8508-5f969ce8d043/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=e9987a42-1035-4fd8-8508-5f969ce8d043&amp;feed=4jXBOWgY" length="47902429" type="audio/mpeg"/>
 <itunes:duration>2993</itunes:duration>
-<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
-</item>
-<item>
-<title>Sat Dec 12 · 1/2 · AI Daily Brief: The Quiet Nationalization of AI</title>
-<guid isPermaLink="false">drive-2026-12-12-78f72532-0f56-4dfd-80b3-c2ba98f9f3fc</guid>
-<pubDate>Sat, 12 Dec 2026 05:00:00 -0500</pubDate>
-<enclosure url="https://anchor.fm/s/f7cac464/podcast/play/131052202/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438929606-44100-2-40ef21a7a67e48.mp3" length="22139297" type="audio/mpeg"/>
-<itunes:duration>1383</itunes:duration>
-<link>https://podcasters.spotify.com/pod/show/nlw/episodes/The-Quiet-Nationalization-of-AI-e3ttt7a</link>
-</item>
-<item>
-<title>Sat Dec 12 · 2/2 · Real Kyper &amp; Bourne: Leafs Hour: Edvinsson Fallout + The Mailbag!</title>
-<guid isPermaLink="false">drive-2026-12-12-8185b81e-c683-4ef2-a272-b145498e03d9</guid>
-<pubDate>Sat, 12 Dec 2026 04:59:00 -0500</pubDate>
-<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/45dad1e5-f7f4-4f84-9148-c818d6359c6b/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=45dad1e5-f7f4-4f84-9148-c818d6359c6b&amp;feed=4jXBOWgY" length="47772443" type="audio/mpeg"/>
-<itunes:duration>2985</itunes:duration>
 <link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
 </item>
 </channel>

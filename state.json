@@ -66,7 +66,8 @@
    "5d32ad02-471e-4999-b1b7-333e5be87423",
    "8e380bd4-6b56-4235-a8e7-3be5ea127eb2",
    "cbf59778-6e79-4db3-81fc-3e9a2ad892c7",
-   "bb7af610-c182-4d0e-a42e-000384a46989"
+   "bb7af610-c182-4d0e-a42e-000384a46989",
+   "9e71de8d-8e5d-4206-a65d-5b2488c8514c"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -141,7 +142,8 @@
    "a51e1433-47e1-416a-a740-5d342737825b",
    "0c1624ce-0a3d-4fd0-a1d3-8b83af953caa",
    "34e112ee-e477-4758-9d6d-e04f68377037",
-   "60a96892-c045-4691-b338-12ecde5863a9"
+   "60a96892-c045-4691-b338-12ecde5863a9",
+   "dcf2b56b-f181-48ae-9cc4-2fae16a8a6b1"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -191,36 +193,6 @@
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "78f72532-0f56-4dfd-80b3-c2ba98f9f3fc",
-   "title": "The Quiet Nationalization of AI",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/131052202/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438929606-44100-2-40ef21a7a67e48.mp3",
-   "length": "22139297",
-   "type": "audio/mpeg",
-   "published": "2026-12-10T01:06:17+00:00",
-   "secs": 1383,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Quiet-Nationalization-of-AI-e3ttt7a",
-   "day": "2026-12-12",
-   "slot": 1,
-   "of": 2,
-   "pubdate": "2026-12-12T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "8185b81e-c683-4ef2-a272-b145498e03d9",
-   "title": "Leafs Hour: Edvinsson Fallout + The Mailbag!",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/45dad1e5-f7f4-4f84-9148-c818d6359c6b/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=45dad1e5-f7f4-4f84-9148-c818d6359c6b&feed=4jXBOWgY",
-   "length": "47772443",
-   "type": "audio/mpeg",
-   "published": "2026-12-02T21:59:35+00:00",
-   "secs": 2985,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-12-12",
-   "slot": 2,
-   "of": 2,
-   "pubdate": "2026-12-12T04:59:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "bd82de8e-8042-4425-91f3-348418a1b228",
@@ -460,6 +432,36 @@
    "slot": 2,
    "of": 2,
    "pubdate": "2026-12-19T04:59:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "9e71de8d-8e5d-4206-a65d-5b2488c8514c",
+   "title": "12 Ways Real People Are Using AI",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/131817412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F439982741-44100-2-35a2e04cf6175.mp3",
+   "length": "23203003",
+   "type": "audio/mpeg",
+   "published": "2026-12-20T13:08:33+00:00",
+   "secs": 1450,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
+   "day": "2026-12-20",
+   "slot": 1,
+   "of": 2,
+   "pubdate": "2026-12-20T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "dcf2b56b-f181-48ae-9cc4-2fae16a8a6b1",
+   "title": "Leafs Hour: Running Out of Time",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/55a240f0-20b0-4fab-88ff-dcf4427646ce/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=55a240f0-20b0-4fab-88ff-dcf4427646ce&feed=4jXBOWgY",
+   "length": "47904100",
+   "type": "audio/mpeg",
+   "published": "2026-12-10T22:00:19+00:00",
+   "secs": 2993,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-20",
+   "slot": 2,
+   "of": 2,
+   "pubdate": "2026-12-20T04:59:00-05:00"
   }
  ]
 }
