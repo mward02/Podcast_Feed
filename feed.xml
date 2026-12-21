@@ -7,7 +7,23 @@
 <description>Daily drive playlist, rebuilt every morning.</description>
 <itunes:author>Matt</itunes:author>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Sun, 20 Dec 2026 10:10:12 -0500</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:46:44 -0500</lastBuildDate>
+<item>
+<title>Mon Dec 21 · 1/2 · Real Kyper &amp; Bourne: Leafs Hour: Challenges of a Teardown</title>
+<guid isPermaLink="false">drive-2026-12-21-2cb17654-7821-4815-a217-d3a88bd3800d</guid>
+<pubDate>Mon, 21 Dec 2026 05:00:00 -0500</pubDate>
+<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/1e3dfd2c-b9e0-4e6b-b619-216e59d9c74c/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=1e3dfd2c-b9e0-4e6b-b619-216e59d9c74c&amp;feed=4jXBOWgY" length="47938373" type="audio/mpeg"/>
+<itunes:duration>2996</itunes:duration>
+<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
+</item>
+<item>
+<title>Mon Dec 21 · 2/2 · MrBallen: The Other Side of the Wall (PODCAST EXCLUSIVE EPISODE)</title>
+<guid isPermaLink="false">drive-2026-12-21-151ec821-c947-4991-b5ec-c6cfe50fc9b9</guid>
+<pubDate>Mon, 21 Dec 2026 04:59:00 -0500</pubDate>
+<enclosure url="https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/78a19cd4-4007-4369-af86-03f9fc465d10/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&amp;awEpisodeId=78a19cd4-4007-4369-af86-03f9fc465d10&amp;feed=dloY8UYJ" length="34151712" type="audio/mpeg"/>
+<itunes:duration>2084</itunes:duration>
+<link>https://ballenstudios.com/</link>
+</item>
 <item>
 <title>Sun Dec 20 · 1/2 · AI Daily Brief: 12 Ways Real People Are Using AI</title>
 <guid isPermaLink="false">drive-2026-12-20-9e71de8d-8e5d-4206-a65d-5b2488c8514c</guid>
@@ -135,22 +151,6 @@
 <enclosure url="https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/6949353d-d4a4-41a7-b523-dcdb3cd8d6f2/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&amp;awEpisodeId=6949353d-d4a4-41a7-b523-dcdb3cd8d6f2&amp;feed=dloY8UYJ" length="34178331" type="audio/mpeg"/>
 <itunes:duration>2136</itunes:duration>
 <link>https://ballenstudios.com/</link>
-</item>
-<item>
-<title>Sun Dec 13 · 1/2 · AI Daily Brief: The AI Gap Is Becoming a Chasm</title>
-<guid isPermaLink="false">drive-2026-12-13-bd82de8e-8042-4425-91f3-348418a1b228</guid>
-<pubDate>Sun, 13 Dec 2026 05:00:00 -0500</pubDate>
-<enclosure url="https://anchor.fm/s/f7cac464/podcast/play/131295421/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439261921-44100-2-bd07d41c652a58.mp3" length="25093432" type="audio/mpeg"/>
-<itunes:duration>1568</itunes:duration>
-<link>https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant</link>
-</item>
-<item>
-<title>Sun Dec 13 · 2/2 · Real Kyper &amp; Bourne: Leafs Hour: Bobrovsky&#x27;s Florida Test</title>
-<guid isPermaLink="false">drive-2026-12-13-7f021999-ad54-4379-951e-1c857997f8f4</guid>
-<pubDate>Sun, 13 Dec 2026 04:59:00 -0500</pubDate>
-<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/e9987a42-1035-4fd8-8508-5f969ce8d043/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=e9987a42-1035-4fd8-8508-5f969ce8d043&amp;feed=4jXBOWgY" length="47902429" type="audio/mpeg"/>
-<itunes:duration>2993</itunes:duration>
-<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
 </item>
 </channel>
 </rss>

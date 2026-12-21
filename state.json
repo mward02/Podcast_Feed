@@ -143,7 +143,8 @@
    "0c1624ce-0a3d-4fd0-a1d3-8b83af953caa",
    "34e112ee-e477-4758-9d6d-e04f68377037",
    "60a96892-c045-4691-b338-12ecde5863a9",
-   "dcf2b56b-f181-48ae-9cc4-2fae16a8a6b1"
+   "dcf2b56b-f181-48ae-9cc4-2fae16a8a6b1",
+   "2cb17654-7821-4815-a217-d3a88bd3800d"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -189,40 +190,11 @@
    "7beea0c3-1251-405b-8d10-cf45ca102263",
    "e7f96b8d-fcbb-4ad6-b807-ad80289ec322",
    "8aab5ea0-4572-4966-a01b-ce6118fd2ec5",
-   "d881d737-daf6-4c1e-9c33-84b9ffb44315"
+   "d881d737-daf6-4c1e-9c33-84b9ffb44315",
+   "151ec821-c947-4991-b5ec-c6cfe50fc9b9"
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "bd82de8e-8042-4425-91f3-348418a1b228",
-   "title": "The AI Gap Is Becoming a Chasm",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/131295421/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439261921-44100-2-bd07d41c652a58.mp3",
-   "length": "25093432",
-   "type": "audio/mpeg",
-   "published": "2026-12-13T13:13:35+00:00",
-   "secs": 1568,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant",
-   "day": "2026-12-13",
-   "slot": 1,
-   "of": 2,
-   "pubdate": "2026-12-13T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "7f021999-ad54-4379-951e-1c857997f8f4",
-   "title": "Leafs Hour: Bobrovsky's Florida Test",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/e9987a42-1035-4fd8-8508-5f969ce8d043/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=e9987a42-1035-4fd8-8508-5f969ce8d043&feed=4jXBOWgY",
-   "length": "47902429",
-   "type": "audio/mpeg",
-   "published": "2026-12-03T22:00:35+00:00",
-   "secs": 2993,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-12-13",
-   "slot": 2,
-   "of": 2,
-   "pubdate": "2026-12-13T04:59:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "a34f07d9-3905-47a5-9921-7e38cbcb0d8a",
@@ -462,6 +434,36 @@
    "slot": 2,
    "of": 2,
    "pubdate": "2026-12-20T04:59:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "2cb17654-7821-4815-a217-d3a88bd3800d",
+   "title": "Leafs Hour: Challenges of a Teardown",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/1e3dfd2c-b9e0-4e6b-b619-216e59d9c74c/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=1e3dfd2c-b9e0-4e6b-b619-216e59d9c74c&feed=4jXBOWgY",
+   "length": "47938373",
+   "type": "audio/mpeg",
+   "published": "2026-12-11T21:59:30+00:00",
+   "secs": 2996,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-21",
+   "slot": 1,
+   "of": 2,
+   "pubdate": "2026-12-21T05:00:00-05:00"
+  },
+  {
+   "show": "MrBallen",
+   "guid": "151ec821-c947-4991-b5ec-c6cfe50fc9b9",
+   "title": "The Other Side of the Wall (PODCAST EXCLUSIVE EPISODE)",
+   "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/78a19cd4-4007-4369-af86-03f9fc465d10/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=78a19cd4-4007-4369-af86-03f9fc465d10&feed=dloY8UYJ",
+   "length": "34151712",
+   "type": "audio/mpeg",
+   "published": "2026-12-21T08:00:00+00:00",
+   "secs": 2084,
+   "link": "https://ballenstudios.com/",
+   "day": "2026-12-21",
+   "slot": 2,
+   "of": 2,
+   "pubdate": "2026-12-21T04:59:00-05:00"
   }
  ]
 }
