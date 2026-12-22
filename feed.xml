@@ -7,7 +7,23 @@
 <description>Daily drive playlist, rebuilt every morning.</description>
 <itunes:author>Matt</itunes:author>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Mon, 21 Dec 2026 13:46:44 -0500</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:35:11 -0500</lastBuildDate>
+<item>
+<title>Tue Dec 22 · 1/2 · AI Daily Brief: Why Anthropic Won&#x27;t Let You Use Its Most Powerful Claude</title>
+<guid isPermaLink="false">drive-2026-12-22-a32deb81-bd50-40d7-993d-e23aa00474bf</guid>
+<pubDate>Tue, 22 Dec 2026 05:00:00 -0500</pubDate>
+<enclosure url="https://anchor.fm/s/f7cac464/podcast/play/131933353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440134147-44100-2-419477ce0a01e.mp3" length="30191280" type="audio/mpeg"/>
+<itunes:duration>1886</itunes:duration>
+<link>https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9</link>
+</item>
+<item>
+<title>Tue Dec 22 · 2/2 · Real Kyper &amp; Bourne: Leafs Hour: What to Do with Bobrovsky + Danford&#x27;s Promising Debut</title>
+<guid isPermaLink="false">drive-2026-12-22-ec750327-1a2e-4185-b212-ea301572fcc6</guid>
+<pubDate>Tue, 22 Dec 2026 04:59:00 -0500</pubDate>
+<enclosure url="https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/f90d8dfd-82b4-40df-bb79-ccde4697b562/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&amp;awEpisodeId=f90d8dfd-82b4-40df-bb79-ccde4697b562&amp;feed=4jXBOWgY" length="47896159" type="audio/mpeg"/>
+<itunes:duration>2993</itunes:duration>
+<link>https://www.sportsnet.ca/590/real-kyper-bourne/</link>
+</item>
 <item>
 <title>Mon Dec 21 · 1/2 · Real Kyper &amp; Bourne: Leafs Hour: Challenges of a Teardown</title>
 <guid isPermaLink="false">drive-2026-12-21-2cb17654-7821-4815-a217-d3a88bd3800d</guid>

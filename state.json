@@ -67,7 +67,8 @@
    "8e380bd4-6b56-4235-a8e7-3be5ea127eb2",
    "cbf59778-6e79-4db3-81fc-3e9a2ad892c7",
    "bb7af610-c182-4d0e-a42e-000384a46989",
-   "9e71de8d-8e5d-4206-a65d-5b2488c8514c"
+   "9e71de8d-8e5d-4206-a65d-5b2488c8514c",
+   "a32deb81-bd50-40d7-993d-e23aa00474bf"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -144,7 +145,8 @@
    "34e112ee-e477-4758-9d6d-e04f68377037",
    "60a96892-c045-4691-b338-12ecde5863a9",
    "dcf2b56b-f181-48ae-9cc4-2fae16a8a6b1",
-   "2cb17654-7821-4815-a217-d3a88bd3800d"
+   "2cb17654-7821-4815-a217-d3a88bd3800d",
+   "ec750327-1a2e-4185-b212-ea301572fcc6"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -464,6 +466,36 @@
    "slot": 2,
    "of": 2,
    "pubdate": "2026-12-21T04:59:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "a32deb81-bd50-40d7-993d-e23aa00474bf",
+   "title": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/131933353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440134147-44100-2-419477ce0a01e.mp3",
+   "length": "30191280",
+   "type": "audio/mpeg",
+   "published": "2026-12-21T19:19:24+00:00",
+   "secs": 1886,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9",
+   "day": "2026-12-22",
+   "slot": 1,
+   "of": 2,
+   "pubdate": "2026-12-22T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "ec750327-1a2e-4185-b212-ea301572fcc6",
+   "title": "Leafs Hour: What to Do with Bobrovsky + Danford's Promising Debut",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/f90d8dfd-82b4-40df-bb79-ccde4697b562/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=f90d8dfd-82b4-40df-bb79-ccde4697b562&feed=4jXBOWgY",
+   "length": "47896159",
+   "type": "audio/mpeg",
+   "published": "2026-12-14T21:59:06+00:00",
+   "secs": 2993,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-22",
+   "slot": 2,
+   "of": 2,
+   "pubdate": "2026-12-22T04:59:00-05:00"
   }
  ]
 }
