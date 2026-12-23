@@ -68,7 +68,8 @@
    "cbf59778-6e79-4db3-81fc-3e9a2ad892c7",
    "bb7af610-c182-4d0e-a42e-000384a46989",
    "9e71de8d-8e5d-4206-a65d-5b2488c8514c",
-   "a32deb81-bd50-40d7-993d-e23aa00474bf"
+   "a32deb81-bd50-40d7-993d-e23aa00474bf",
+   "c926ce1c-92a1-4303-8e5a-600cf9525a84"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -146,7 +147,8 @@
    "60a96892-c045-4691-b338-12ecde5863a9",
    "dcf2b56b-f181-48ae-9cc4-2fae16a8a6b1",
    "2cb17654-7821-4815-a217-d3a88bd3800d",
-   "ec750327-1a2e-4185-b212-ea301572fcc6"
+   "ec750327-1a2e-4185-b212-ea301572fcc6",
+   "7a8cc874-bddc-41f1-8eb8-f1fef3cf8f3f"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -193,55 +195,11 @@
    "e7f96b8d-fcbb-4ad6-b807-ad80289ec322",
    "8aab5ea0-4572-4966-a01b-ce6118fd2ec5",
    "d881d737-daf6-4c1e-9c33-84b9ffb44315",
-   "151ec821-c947-4991-b5ec-c6cfe50fc9b9"
+   "151ec821-c947-4991-b5ec-c6cfe50fc9b9",
+   "722db710-09a0-4d3d-9a79-5fc741a5e4e8"
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "a34f07d9-3905-47a5-9921-7e38cbcb0d8a",
-   "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/131390921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439394054-44100-2-02a5f230fea0f8.mp3",
-   "length": "27452394",
-   "type": "audio/mpeg",
-   "published": "2026-12-14T19:37:11+00:00",
-   "secs": 1715,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809",
-   "day": "2026-12-15",
-   "slot": 1,
-   "of": 3,
-   "pubdate": "2026-12-15T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "86f3bc88-8a85-4a02-9a83-e47f55a3432a",
-   "title": "Leafs Hour: Moral Victory Frustration",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/cadc3f1e-8492-48d2-bee9-080e3d5deb4d/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=cadc3f1e-8492-48d2-bee9-080e3d5deb4d&feed=4jXBOWgY",
-   "length": "47820509",
-   "type": "audio/mpeg",
-   "published": "2026-12-07T22:01:51+00:00",
-   "secs": 2988,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-12-15",
-   "slot": 2,
-   "of": 3,
-   "pubdate": "2026-12-15T04:59:00-05:00"
-  },
-  {
-   "show": "MrBallen",
-   "guid": "7beea0c3-1251-405b-8d10-cf45ca102263",
-   "title": "The Front Desk (PODCAST EXCLUSIVE EPISODE)",
-   "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/6949353d-d4a4-41a7-b523-dcdb3cd8d6f2/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=6949353d-d4a4-41a7-b523-dcdb3cd8d6f2&feed=dloY8UYJ",
-   "length": "34178331",
-   "type": "audio/mpeg",
-   "published": "2026-12-14T08:00:00+00:00",
-   "secs": 2136,
-   "link": "https://ballenstudios.com/",
-   "day": "2026-12-15",
-   "slot": 3,
-   "of": 3,
-   "pubdate": "2026-12-15T04:58:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "5d32ad02-471e-4999-b1b7-333e5be87423",
@@ -496,6 +454,51 @@
    "slot": 2,
    "of": 2,
    "pubdate": "2026-12-22T04:59:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "c926ce1c-92a1-4303-8e5a-600cf9525a84",
+   "title": "Claude Opus 5.6: Everything You Need to Know",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/132029497/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440268554-44100-2-2b27836d4c2d4.mp3",
+   "length": "24899917",
+   "type": "audio/mpeg",
+   "published": "2026-12-23T00:29:50+00:00",
+   "secs": 1556,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Claude-Opus-5-6-Everything-You-Need-to-Know-e3urnjp",
+   "day": "2026-12-23",
+   "slot": 1,
+   "of": 3,
+   "pubdate": "2026-12-23T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "7a8cc874-bddc-41f1-8eb8-f1fef3cf8f3f",
+   "title": "Habs Look to Break Through + Coaching Questions with Kirk Muller",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/ab32b8ea-21f5-43dc-b1b0-7cb674541453/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=ab32b8ea-21f5-43dc-b1b0-7cb674541453&feed=4jXBOWgY",
+   "length": "47738589",
+   "type": "audio/mpeg",
+   "published": "2026-12-14T23:00:02+00:00",
+   "secs": 2983,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-23",
+   "slot": 2,
+   "of": 3,
+   "pubdate": "2026-12-23T04:59:00-05:00"
+  },
+  {
+   "show": "MrBallen",
+   "guid": "722db710-09a0-4d3d-9a79-5fc741a5e4e8",
+   "title": "Beyond Belief (PODCAST EXCLUSIVE EPISODE)",
+   "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/35b5a557-4862-47ec-bca9-06b80dbb53c7/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=35b5a557-4862-47ec-bca9-06b80dbb53c7&feed=dloY8UYJ",
+   "length": "30618528",
+   "type": "audio/mpeg",
+   "published": "2026-12-23T08:00:00+00:00",
+   "secs": 1913,
+   "link": "https://ballenstudios.com/",
+   "day": "2026-12-23",
+   "slot": 3,
+   "of": 3,
+   "pubdate": "2026-12-23T04:58:00-05:00"
   }
  ]
 }
