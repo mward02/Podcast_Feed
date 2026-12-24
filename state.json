@@ -69,7 +69,8 @@
    "bb7af610-c182-4d0e-a42e-000384a46989",
    "9e71de8d-8e5d-4206-a65d-5b2488c8514c",
    "a32deb81-bd50-40d7-993d-e23aa00474bf",
-   "c926ce1c-92a1-4303-8e5a-600cf9525a84"
+   "c926ce1c-92a1-4303-8e5a-600cf9525a84",
+   "755cca25-4bef-4379-ac97-583797888fb8"
   ],
   "Real Kyper & Bourne": [
    "cf6dab31-ae03-47f8-96fe-b78b203327f0",
@@ -148,7 +149,8 @@
    "dcf2b56b-f181-48ae-9cc4-2fae16a8a6b1",
    "2cb17654-7821-4815-a217-d3a88bd3800d",
    "ec750327-1a2e-4185-b212-ea301572fcc6",
-   "7a8cc874-bddc-41f1-8eb8-f1fef3cf8f3f"
+   "7a8cc874-bddc-41f1-8eb8-f1fef3cf8f3f",
+   "3c78962f-37a9-4da4-907c-e5657eac00bc"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -200,51 +202,6 @@
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "5d32ad02-471e-4999-b1b7-333e5be87423",
-   "title": "The Next Big Shift in How We Use AI",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/131476004/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439513550-44100-2-94d3df506226e.mp3",
-   "length": "26859310",
-   "type": "audio/mpeg",
-   "published": "2026-12-15T21:16:31+00:00",
-   "secs": 1678,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Next-Big-Shift-in-How-We-Use-AI-e3uar34",
-   "day": "2026-12-16",
-   "slot": 1,
-   "of": 3,
-   "pubdate": "2026-12-16T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "a51e1433-47e1-416a-a740-5d342737825b",
-   "title": "Concern Levels Rising In Montreal with David Amber",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/aa50d83c-f4f0-457c-914c-ce371ebbb0a3/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=aa50d83c-f4f0-457c-914c-ce371ebbb0a3&feed=4jXBOWgY",
-   "length": "47835973",
-   "type": "audio/mpeg",
-   "published": "2026-12-07T22:59:23+00:00",
-   "secs": 2989,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-12-16",
-   "slot": 2,
-   "of": 3,
-   "pubdate": "2026-12-16T04:59:00-05:00"
-  },
-  {
-   "show": "MrBallen",
-   "guid": "e7f96b8d-fcbb-4ad6-b807-ad80289ec322",
-   "title": "What Are the Odds? (PODCAST EXCLUSIVE EPISODE)",
-   "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/86ec4edb-21d5-4b87-a341-97ed0e190bd7/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=86ec4edb-21d5-4b87-a341-97ed0e190bd7&feed=dloY8UYJ",
-   "length": "23980919",
-   "type": "audio/mpeg",
-   "published": "2026-12-16T08:00:00+00:00",
-   "secs": 1498,
-   "link": "https://ballenstudios.com/",
-   "day": "2026-12-16",
-   "slot": 3,
-   "of": 3,
-   "pubdate": "2026-12-16T04:58:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "8e380bd4-6b56-4235-a8e7-3be5ea127eb2",
@@ -499,6 +456,36 @@
    "slot": 3,
    "of": 3,
    "pubdate": "2026-12-23T04:58:00-05:00"
+  },
+  {
+   "show": "AI Daily Brief",
+   "guid": "755cca25-4bef-4379-ac97-583797888fb8",
+   "title": "The Coming Two-Tier AI Economy",
+   "url": "https://anchor.fm/s/f7cac464/podcast/play/132098312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440365587-44100-2-d6dfa7c677b988.mp3",
+   "length": "31255404",
+   "type": "audio/mpeg",
+   "published": "2026-12-23T22:27:55+00:00",
+   "secs": 1953,
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Coming-Two-Tier-AI-Economy-e3utqq8",
+   "day": "2026-12-24",
+   "slot": 1,
+   "of": 2,
+   "pubdate": "2026-12-24T05:00:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "3c78962f-37a9-4da4-907c-e5657eac00bc",
+   "title": "Leafs Hour: Is McKenna Ready For More?",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/07be1e13-7cce-47e7-8ec1-3ba45cbe4d4d/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=07be1e13-7cce-47e7-8ec1-3ba45cbe4d4d&feed=4jXBOWgY",
+   "length": "47932104",
+   "type": "audio/mpeg",
+   "published": "2026-12-15T22:02:19+00:00",
+   "secs": 2995,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-24",
+   "slot": 2,
+   "of": 2,
+   "pubdate": "2026-12-24T04:59:00-05:00"
   }
  ]
 }
