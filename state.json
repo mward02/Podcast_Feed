@@ -152,7 +152,8 @@
    "ec750327-1a2e-4185-b212-ea301572fcc6",
    "7a8cc874-bddc-41f1-8eb8-f1fef3cf8f3f",
    "3c78962f-37a9-4da4-907c-e5657eac00bc",
-   "27433969-205e-4868-a2f4-49b57a2c17c3"
+   "27433969-205e-4868-a2f4-49b57a2c17c3",
+   "d0e64bbe-6287-4f45-b918-5e9cc454a1fb"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -205,51 +206,6 @@
   ]
  },
  "items": [
-  {
-   "show": "AI Daily Brief",
-   "guid": "cbf59778-6e79-4db3-81fc-3e9a2ad892c7",
-   "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
-   "url": "https://anchor.fm/s/f7cac464/podcast/play/131637927/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439735660-44100-2-74ea514555bab.mp3",
-   "length": "26735594",
-   "type": "audio/mpeg",
-   "published": "2026-12-17T20:08:59+00:00",
-   "secs": 1670,
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77",
-   "day": "2026-12-18",
-   "slot": 1,
-   "of": 3,
-   "pubdate": "2026-12-18T05:00:00-05:00"
-  },
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "34e112ee-e477-4758-9d6d-e04f68377037",
-   "title": "Vally's View: Who Are the True Contenders?",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/68028ebf-5b6a-4b03-a576-b27df44270b6/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=68028ebf-5b6a-4b03-a576-b27df44270b6&feed=4jXBOWgY",
-   "length": "47937119",
-   "type": "audio/mpeg",
-   "published": "2026-12-08T22:59:44+00:00",
-   "secs": 2996,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-12-18",
-   "slot": 2,
-   "of": 3,
-   "pubdate": "2026-12-18T04:59:00-05:00"
-  },
-  {
-   "show": "MrBallen",
-   "guid": "d881d737-daf6-4c1e-9c33-84b9ffb44315",
-   "title": "A Grave Mistake (PODCAST EXCLUSIVE EPISODE)",
-   "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/8b5ebb52-85d8-4fd6-aef7-8a50925632b8/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=8b5ebb52-85d8-4fd6-aef7-8a50925632b8&feed=dloY8UYJ",
-   "length": "25498946",
-   "type": "audio/mpeg",
-   "published": "2026-12-18T08:00:00+00:00",
-   "secs": 1593,
-   "link": "https://ballenstudios.com/",
-   "day": "2026-12-18",
-   "slot": 3,
-   "of": 3,
-   "pubdate": "2026-12-18T04:58:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "bb7af610-c182-4d0e-a42e-000384a46989",
@@ -489,6 +445,21 @@
    "slot": 3,
    "of": 3,
    "pubdate": "2026-12-25T04:58:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "d0e64bbe-6287-4f45-b918-5e9cc454a1fb",
+   "title": "Leafs Hour: Time For Change Behind the Bench?",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/2be2b610-e624-4381-a2d0-f2d304ba1a6d/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=2be2b610-e624-4381-a2d0-f2d304ba1a6d&feed=4jXBOWgY",
+   "length": "47901175",
+   "type": "audio/mpeg",
+   "published": "2026-12-16T23:25:51+00:00",
+   "secs": 2993,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-26",
+   "slot": 1,
+   "of": 1,
+   "pubdate": "2026-12-26T05:00:00-05:00"
   }
  ]
 }
