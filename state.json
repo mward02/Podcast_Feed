@@ -157,7 +157,8 @@
    "27433969-205e-4868-a2f4-49b57a2c17c3",
    "d0e64bbe-6287-4f45-b918-5e9cc454a1fb",
    "9a11ccb2-e04a-4d2d-8626-2082fab48e82",
-   "c23f6239-fe36-4fe1-b4e2-31ef4de471a3"
+   "c23f6239-fe36-4fe1-b4e2-31ef4de471a3",
+   "2e9ede26-5b94-4519-92c9-dea88817332c"
   ],
   "MrBallen": [
    "de321f84-1b99-460b-bc17-094a336de6f9",
@@ -211,36 +212,6 @@
   ]
  },
  "items": [
-  {
-   "show": "Real Kyper & Bourne",
-   "guid": "2cb17654-7821-4815-a217-d3a88bd3800d",
-   "title": "Leafs Hour: Challenges of a Teardown",
-   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/1e3dfd2c-b9e0-4e6b-b619-216e59d9c74c/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=1e3dfd2c-b9e0-4e6b-b619-216e59d9c74c&feed=4jXBOWgY",
-   "length": "47938373",
-   "type": "audio/mpeg",
-   "published": "2026-12-11T21:59:30+00:00",
-   "secs": 2996,
-   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
-   "day": "2026-12-21",
-   "slot": 1,
-   "of": 2,
-   "pubdate": "2026-12-21T05:00:00-05:00"
-  },
-  {
-   "show": "MrBallen",
-   "guid": "151ec821-c947-4991-b5ec-c6cfe50fc9b9",
-   "title": "The Other Side of the Wall (PODCAST EXCLUSIVE EPISODE)",
-   "url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/814143cd-09c6-426f-920a-7be9b3dc1506/episodes/78a19cd4-4007-4369-af86-03f9fc465d10/audio/128/default.mp3?aid=rss_feed&awCollectionId=814143cd-09c6-426f-920a-7be9b3dc1506&awEpisodeId=78a19cd4-4007-4369-af86-03f9fc465d10&feed=dloY8UYJ",
-   "length": "34151712",
-   "type": "audio/mpeg",
-   "published": "2026-12-21T08:00:00+00:00",
-   "secs": 2084,
-   "link": "https://ballenstudios.com/",
-   "day": "2026-12-21",
-   "slot": 2,
-   "of": 2,
-   "pubdate": "2026-12-21T04:59:00-05:00"
-  },
   {
    "show": "AI Daily Brief",
    "guid": "a32deb81-bd50-40d7-993d-e23aa00474bf",
@@ -480,6 +451,21 @@
    "slot": 3,
    "of": 3,
    "pubdate": "2026-12-28T04:58:00-05:00"
+  },
+  {
+   "show": "Real Kyper & Bourne",
+   "guid": "2e9ede26-5b94-4519-92c9-dea88817332c",
+   "title": "Willy Gets Benched + Heat on Hiller",
+   "url": "https://rogers.simplecastaudio.com/ca56cc7b-feb6-4153-a5d8-5e47151a9386/episodes/4df2a74c-8b53-4e4a-897d-88a225c43e2b/audio/128/default.mp3?aid=rss_feed&awCollectionId=ca56cc7b-feb6-4153-a5d8-5e47151a9386&awEpisodeId=4df2a74c-8b53-4e4a-897d-88a225c43e2b&feed=4jXBOWgY",
+   "length": "47915385",
+   "type": "audio/mpeg",
+   "published": "2026-12-21T23:01:59+00:00",
+   "secs": 2994,
+   "link": "https://www.sportsnet.ca/590/real-kyper-bourne/",
+   "day": "2026-12-29",
+   "slot": 1,
+   "of": 1,
+   "pubdate": "2026-12-29T05:00:00-05:00"
   }
  ]
 }
